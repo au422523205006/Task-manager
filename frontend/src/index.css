@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  background: #54619c;
+}
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+}
+.dashboard-container{
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.dashboard-title{
+  text-align:center;
+  font-size:40px;
+  color:white;
+  margin-bottom:30px;
+}
+.task-card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:16px;
+  margin-bottom:20px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.task-card:hover{
+  transform:translateY(-3px);
+}
+.task-btn{
+  padding:12px 20px;
+  font-size:16px;
+  border-radius:10px;
+  color:white;
+  font-weight:600;
+}
+
+.edit-btn{
+  background:#2563eb;
+}
+
+.delete-btn{
+  background:#dc2626;
+}
+
+.toggle-btn{
+  background:#16a34a;
+}
+.completed{
+  background:#16a34a;
+  color:white;
+  padding:8px 14px;
+  border-radius:999px;
+}
+
+.pending{
+  background:#facc15;
+  color:black;
+  padding:8px 14px;
+  border-radius:999px;
+}
